@@ -1,0 +1,6 @@
+{
+  "name": "Il Forno Italian Restaurant",
+  "description": "Authentic wood-fired Neapolitan pizza and handmade Italian pasta restaurant in Pakistan with online ordering and WhatsApp checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
